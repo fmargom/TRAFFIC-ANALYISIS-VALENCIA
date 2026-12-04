@@ -21,7 +21,7 @@ The map below shows the spatial distribution of the **1,129 traffic sensors** ac
 
 ---
 
-## 🧠 What This Project Demonstrates (For Recruiters)
+## 🧠 What This Project Demonstrates
 
 This project highlights my ability to handle **large-scale, messy real-world data** from raw collection to clear, actionable insights:
 
